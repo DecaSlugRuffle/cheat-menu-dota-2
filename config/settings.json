@@ -1,0 +1,15 @@
+{
+  "build": "wzxa-4c0960",
+  "stack": [
+    "java",
+    "ruby",
+    "rust"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 348,
+  "rev": "8nq8-5426"
+}
