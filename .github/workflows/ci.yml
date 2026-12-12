@@ -1,0 +1,9 @@
+name: sh-wzxa4c0960
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sh check.sh
+# 3xea-4aea
