@@ -1,0 +1,8 @@
+# wzxa-4c0960
+.idea/
+*.log
+target/
+*.lock.bak
+.DS_Store
+tmp/
+# wwr7-9170
